@@ -2,6 +2,10 @@
 
 Companion files for the **Databricks Genie Ontology** YouTube video. Meridian Labs is a fictional company and all data is synthetic.
 
+▶️ **Watch the video:** https://youtu.be/UiY_DNLesP4
+
+[![Watch the video](https://img.youtube.com/vi/UiY_DNLesP4/hqdefault.jpg)](https://youtu.be/UiY_DNLesP4)
+
 ## Files
 
 | File | What it is |
@@ -19,4 +23,4 @@ Download everything at once: [ZIP](https://github.com/sudarshan-koirala/genie-on
    (Catalog Explorer > Create > Create or modify table).
 3. Use `Meridian-Business-Glossary.docx` as the business glossary, as shown in the video.
 
-> Follow the video for the full step-by-step walkthrough.
+> Follow the [video](https://youtu.be/UiY_DNLesP4) for the full step-by-step walkthrough.
