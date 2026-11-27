@@ -4,8 +4,6 @@ Companion files for the **Databricks Genie Ontology** YouTube video. Meridian La
 
 ▶️ **Watch the video:** https://youtu.be/UiY_DNLesP4
 
-[![Watch the video](https://img.youtube.com/vi/UiY_DNLesP4/hqdefault.jpg)](https://youtu.be/UiY_DNLesP4)
-
 ## Files
 
 | File | What it is |
