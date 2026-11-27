@@ -19,4 +19,4 @@ Download everything at once: [ZIP](https://github.com/sudarshan-koirala/genie-on
    (Catalog Explorer > Create > Create or modify table).
 3. Use `Meridian-Business-Glossary.docx` as the business glossary, as shown in the video.
 
-> Note: Genie Ontology is not available on Databricks Free Edition.
+> Follow the video for the full step-by-step walkthrough.
